@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Учебная дисциплина «Представление и обработка знаний в информационных системах»" />
+  <title>ПиОЗвИС — Представление и обработка знаний в информационных системах</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Шапка -->
+  <header class="navbar">
+    <div class="container navbar__inner">
+      <a href="#" class="logo">
+        <span class="logo__mark">◈</span>
+        <span class="logo__text">ПиОЗвИС</span>
+      </a>
+
+      <nav class="nav" id="nav">
+        <a href="#about">О дисциплине</a>
+        <a href="#modules">Модули</a>
+        <a href="#contacts">Контакты</a>
+        <div class="nav-auth" id="navAuth"></div>
+      </nav>
+
+      <button class="burger" id="burger" aria-label="Открыть меню">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Главный экран -->
+  <section class="hero">
+    <svg class="hero__graph" viewBox="0 0 1200 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <g>
+        <line x1="110" y1="120" x2="330" y2="70" />
+        <line x1="330" y1="70" x2="560" y2="150" />
+        <line x1="560" y1="150" x2="800" y2="90" />
+        <line x1="800" y1="90" x2="1030" y2="150" />
+        <line x1="1030" y1="150" x2="1140" y2="330" />
+        <line x1="1140" y1="330" x2="1020" y2="510" />
+        <line x1="1020" y1="510" x2="780" y2="540" />
+        <line x1="780" y1="540" x2="560" y2="450" />
+        <line x1="560" y1="450" x2="330" y2="530" />
+        <line x1="330" y1="530" x2="130" y2="420" />
+        <line x1="130" y1="420" x2="60" y2="260" />
+        <line x1="60" y1="260" x2="110" y2="120" />
+        <line x1="330" y1="70" x2="560" y2="450" />
+        <line x1="560" y1="150" x2="780" y2="540" />
+        <line x1="800" y1="90" x2="1020" y2="510" />
+        <line x1="1030" y1="150" x2="560" y2="450" />
+        <line x1="1020" y1="510" x2="560" y2="450" />
+      </g>
+      <g>
+        <circle cx="110" cy="120" r="5" style="animation-delay:-0.4s" />
+        <circle cx="330" cy="70" r="7" style="animation-delay:-1.2s" />
+        <circle cx="560" cy="150" r="5" style="animation-delay:-2.1s" />
+        <circle cx="800" cy="90" r="6" style="animation-delay:-0.8s" />
+        <circle cx="1030" cy="150" r="8" style="animation-delay:-1.6s" />
+        <circle cx="1140" cy="330" r="5" style="animation-delay:-2.6s" />
+        <circle cx="1020" cy="510" r="6" style="animation-delay:-0.2s" />
+        <circle cx="780" cy="540" r="5" style="animation-delay:-1.9s" />
+        <circle cx="560" cy="450" r="7" style="animation-delay:-0.7s" />
+        <circle cx="330" cy="530" r="5" style="animation-delay:-2.3s" />
+        <circle cx="130" cy="420" r="6" style="animation-delay:-1.4s" />
+        <circle cx="60" cy="260" r="4" style="animation-delay:-2.9s" />
+      </g>
+    </svg>
+
+    <div class="container hero__inner">
+      <p class="hero__eyebrow">Учебная дисциплина</p>
+      <h1>Представление и обработка знаний<br />в информационных системах</h1>
+      <p class="hero__sub">
+        От семантических сетей и онтологий до графов знаний и экспертных систем:
+        учимся формализовать знания и превращать их в работающие алгоритмы.
+      </p>
+      <div class="hero__actions">
+        <a href="#modules" class="btn btn--primary">Изучить модули</a>
+      </div>
+      <div class="hero__stats">
+        <div><b>8</b><span>модулей</span></div>
+        <div><b>72</b><span>часа</span></div>
+        <div><b>128</b><span>лекций</span></div>
+        <div><b>32</b><span>теста</span></div>
+        <div><b>1</b><span>проект</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- О дисциплине -->
+  <section id="about" class="section">
+    <div class="container">
+      <h2 class="section__title reveal">О дисциплине</h2>
+      <p class="section__lead reveal">
+        Курс посвящён тому, как знания превращаются в данные: как описать предметную
+        область формально, чтобы машина могла с ней работать — хранить, искать и делать выводы.
+      </p>
+
+      <div class="about-grid">
+        <article class="card reveal">
+          <div class="card__icon">🎯</div>
+          <h3>Цель курса</h3>
+          <p>
+            Сформировать системное понимание принципов формализации знаний и освоить
+            практические инструменты их представления и обработки в информационных системах.
+          </p>
+        </article>
+        <article class="card reveal">
+          <div class="card__icon">🧰</div>
+          <h3>Что вы освоите</h3>
+          <p>
+            Проектировать онтологии, описывать знания в RDF/OWL, писать правила логического
+            вывода, строить базы знаний и графы знаний, извлекать факты из текста.
+          </p>
+        </article>
+        <article class="card reveal">
+          <div class="card__icon">🎓</div>
+          <h3>Формат обучения</h3>
+          <p>
+            Лекции, практикумы в компьютерных классах, разбор кейсов и итоговый проект —
+            собственная база знаний по выбранной предметной области.
+          </p>
+  <script src="auth.js"></script>    </div>
+    </div>
+  </section>
+
+  <!-- Модули -->
+  <section id="modules" class="section section--alt">
+    <div class="container">
+      <h2 class="section__title reveal">Модули курса</h2>
+      <p class="section__lead reveal">
+        Восемь тем — от базовых моделей представления знаний до графов знаний и машинного обучения.
+        Заходите в модуль, читайте лекции и проходите тесты по каждой теме — прогресс сохраняется автоматически.
+      </p>
+
+      <div class="progress-panel reveal" id="progressPanel">
+        <div class="progress-panel__head">
+          <h3>Прогресс прохождения курса</h3>
+          <span class="progress-panel__value" id="progressValue">0%</span>
+        </div>
+        <div class="progress-panel__bar">
+          <div class="progress-panel__fill" id="progressFill"></div>
+        </div>
+       <div class="progress-panel__meta">
+  <span id="progressTopics">Пройдено тем: 0 из 32</span>
+  <span id="progressModules">Модулей завершено: 0 из 8</span>
+  <button type="button" class="progress-panel__reset" id="certificateBtn" style="display:none">🎓 Сертификат</button>
+  <button type="button" class="progress-panel__reset" id="exportCourse">Экспорт курса</button>
+  <button type="button" class="progress-panel__reset" id="importCourse">Импорт курса</button>
+  <input type="file" id="importCourseFile" accept=".json" hidden />
+  <button type="button" class="progress-panel__reset" id="resetProgress">Сбросить прогресс</button>
+  <button type="button" class="progress-panel__reset" id="resetCourse">Сбросить курс</button>
+      <script src="auth.js"></script></div>
+      </div>
+
+      <div class="modules-grid" id="modulesGrid"></div>
+    </div>
+  </section>
+
+  <!-- Контакты -->
+  <section id="contacts" class="section">
+    <div class="container">
+      <h2 class="section__title reveal">Контакты</h2>
+      <p class="section__lead reveal">
+        Вопросы по курсу, консультации и запись на проект.
+      </p>
+
+      <div class="contacts-grid">
+        <article class="card reveal">
+          <div class="card__icon">✉️</div>
+          <h3>Почта</h3>
+          <p>piozvis@example.edu</p>
+        </article>
+        <article class="card reveal">
+          <div class="card__icon">🏛️</div>
+          <h3>Кафедра</h3>
+          <p>Кафедра информационных технологий, корпус 2</p>
+        </article>
+        <article class="card reveal">
+          <div class="card__icon">🚪</div>
+          <h3>Аудитория</h3>
+          <p>Ауд. 214, компьютерный класс</p>
+        </article>
+        <article class="card reveal">
+          <div class="card__icon">🕒</div>
+          <h3>Консультации</h3>
+          <p>Вторник, 16:00–18:00</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Подвал -->
+  <footer class="footer">
+    <div class="container">
+      <span>© 2026 ПиОЗвИС · Учебный макет</span>
+      <span>Представление и обработка знаний в информационных системах</span>
+    </div>
+  </footer>
+
+  <!-- Оверлей модуля / теста / лекций -->
+  <div class="overlay" id="moduleView" hidden>
+    <div class="overlay__inner" id="moduleViewContent"></div>
+  </div>
+  <div class="overlay" id="authView" hidden>
+  <div class="overlay__inner" id="authViewContent"></div>
+</div>
+
+  <script src="data.js"></script>
+  <script src="lectures.js"></script>
+<script src="auth.obf.js"></script>
+<script src="script.obf.js"></script>
+</body>
+</html>
